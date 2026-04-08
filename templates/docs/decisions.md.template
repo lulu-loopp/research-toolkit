@@ -1,0 +1,17 @@
+# Research decisions
+
+<!-- Format for each entry:
+
+## DEC-[NNN]: [Short title] ([date])
+**Status**: ACTIVE | SUPERSEDED by DEC-XXX | REVERTED
+**Supersedes**: DEC-XXX (if applicable)
+**Context**: [What prompted this decision]
+**Options considered**:
+- Option A: [description]
+- Option B: [description]
+**Reasoning**: [Why chosen]
+**Evidence**: [Supporting experiment/analysis]
+
+Sliding window: All ACTIVE + 5 most recent non-ACTIVE.
+Archive older entries to decisions_archive.md.
+-->

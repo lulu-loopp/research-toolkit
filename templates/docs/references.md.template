@@ -1,0 +1,21 @@
+# Research references
+
+## Active references
+
+<!-- Format:
+## REF-[NNN]: [Short title] ([date found])
+- **Full title**: [Paper title]
+- **Authors**: [Author list]
+- **Source**: [URL or DOI]
+- **Found during**: [Which discussion/experiment]
+- **Key takeaway**: [1-2 sentences]
+- **Relevance**: [Connection to our work]
+- **BibTeX key**: [key] (if available)
+- **Update**: [Optional: relevance change note]
+
+Sliding window: 20 active. Move stale refs to Archive section.
+-->
+
+## Archive
+
+<!-- References no longer directly relevant -->

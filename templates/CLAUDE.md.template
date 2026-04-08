@@ -1,0 +1,40 @@
+# [PROJECT_NAME]
+
+## Project overview
+@docs/context.md
+
+## Coding standards
+@.claude/rules/coding.md
+
+## Experiment SOP
+@.claude/rules/experiment.md
+
+## Known issues
+@.claude/rules/known_issues.md
+
+## Session rules
+
+### Auto-resume（每次新 session 自动执行）
+当用户开始新对话时，自动执行以下步骤（无需用户输入命令）：
+1. 读取 docs/context.md 获取当前项目状态
+2. 如果 docs/sessions/ 下有 session 摘要文件，读取最近 3 个，了解近期工作脉络
+3. 向用户简要汇报（3-5 句话）：当前在做什么、上次停在哪里、有哪些未完成的线索
+4. 询问用户本次 session 想做什么
+
+### 日常规则
+- 当遇到有价值但不属于决策/实验/文献/问题的信息时，记录到 docs/notes.md
+- Before clearing: run /wrap-up to save important information
+- When context reaches ~50%: wrap up and clear
+- After experiments: update experiment_log.md and context.md
+- When making decisions: record in decisions.md with ACTIVE status
+- When changing direction: mark old decisions as SUPERSEDED immediately
+
+## 代码执行规则
+当需要执行以下操作时，必须使用 subagent（Task 工具）在独立上下文中执行：
+- 运行实验或仿真
+- 执行测试
+- 大量文件读取或代码分析
+- 任何预计输出超过 20 行的 bash 命令
+- 代码重构或批量修改
+
+主会话保留用于：讨论、分析、方案设计、记忆文件更新、简短的文件查看

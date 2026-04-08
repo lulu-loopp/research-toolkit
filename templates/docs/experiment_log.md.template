@@ -1,0 +1,19 @@
+# Experiment log
+
+<!-- Format for each entry:
+
+## EXP-[NNN]: [Title] ([date])
+**Config**: [Key parameters]
+**Baseline**: [Reference experiment]
+**Results**:
+| Metric | Baseline | This | Δ |
+|--------|----------|------|---|
+| ...    | ...      | ...  | ...|
+**Key finding**: [One sentence]
+**Decision**: [What was decided]
+**Note**: [Optional: "Conclusions superseded by EXP-XXX"]
+**Files**: [paths]
+**Commit**: [hash]
+
+Sliding window: 20 entries max. Archive older to experiment_archive.md.
+-->
